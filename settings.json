@@ -1,20 +1,38 @@
 {
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "Alex_0419",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "india2.freegamehost.xyz",
-    "port": 25865,
+    "ip": "india2.freegamehost.xyz:25291",
+    "port": 25291,
     "version": ""
+  },
+  "behavior": {
+    "session": {
+      "enabled": true,
+      "minOnlineMin": 25,
+      "maxOnlineMin": 55,
+      "minOfflineSec": 10,
+      "maxOfflineSec": 25
+    },
+    "movement": {
+      "enabled": false,
+      "maxRadius": 6
+    },
+    "actionIntervalSec": {
+      "min": 7,
+      "max": 32
+    },
+    "autoEat": true
   },
   "utils": {
     "auto-auth": {
       "enabled": false,
-      "password": "SoloPlayz"
+      "password": "YourPassword123"
     },
     "auto-reconnect-delay": 5000,
-    "max-reconnect-delay": 60000
+    "max-reconnect-delay": 25000
   }
 }
