@@ -129,3 +129,6 @@ node index.js
   若新服务器版本不在默认保留列表中，删除 `runtime/` 目录（或删除 `runtime/.ready`）后重启，引导脚本会自动重新探测并拉取对应版本协议数据。
 - **如何自定义默认保留的 Minecraft 版本？**
   修改 `index.js` 顶部的 `KEEP_MC_VERSIONS` 数组后，删除 `runtime/.ready` 重启即可生效。
+  ## 关闭定时下线
+- **如何关闭定时下线功能？**
+  index.js 中的 scheduleSessionLeave() 已经内置了开关判断（if (!s.enabled) return;），将 settings.json 里的 behavior.session.enabled 改为 false 即可关闭定时主动下线。
